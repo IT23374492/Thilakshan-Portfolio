@@ -153,10 +153,11 @@ export default function Navbar() {
                 {isDarkMode ? <FaSun size={20} /> : <FaMoon size={20} />}
               </button>
               <a
-                href="/Kanagarajah_Thilakshan_CV.docx"
-                download
+                href="/Kanagarajah_Thilakshan_CV.pdf"
+                download="Kanagarajah_Thilakshan_CV.pdf"
                 className="flex-1 py-2 rounded-lg bg-gradient-to-r from-red-500 to-orange-500
                            text-white text-center font-semibold text-sm flex items-center justify-center gap-2"
+                aria-label="Download Resume (PDF)"
                 onClick={() => setIsOpen(false)}
               >
                 <span>📥</span> Resume
