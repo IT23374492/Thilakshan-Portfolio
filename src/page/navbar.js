@@ -63,13 +63,13 @@ export default function Navbar() {
             className="flex items-center gap-2 cursor-pointer"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.97 }}
-            aria-label="Kanagarajah Thilakshan — Home"
+            aria-label="Thilakshan Kanagarajah — Home"
           >
             <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-red-500 to-orange-500 flex items-center justify-center shadow-md">
               <span className="text-white font-black text-sm leading-none">KT</span>
             </div>
             <span className="text-base font-bold text-gray-900 dark:text-white hidden sm:block">
-              Kanagarajah
+              Thilak
             </span>
           </motion.a>
 

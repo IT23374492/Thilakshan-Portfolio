@@ -3,7 +3,8 @@ import { motion } from 'framer-motion';
 import {
   FaPython, FaReact, FaDatabase, FaFlask, FaGitAlt,
   FaNode, FaJava, FaTable, FaBrain, FaChartBar,
-  FaJs, FaCogs,
+  FaJs, FaCogs, FaChartPie, FaLayerGroup, FaRocket,
+  FaChartLine, FaLeaf, FaBolt,
 } from 'react-icons/fa';
 
 function use3DTilt() {
@@ -52,35 +53,46 @@ function SkillCard({ skill, idx }) {
 
 export default function Skills() {
   const skillsData = [
-    { name: 'Python',           icon: <FaPython />,      color: 'from-blue-500 to-cyan-500'      },
-    { name: 'Machine Learning', icon: <FaBrain />,        color: 'from-purple-500 to-pink-500'    },
-    { name: 'React',            icon: <FaReact />,        color: 'from-cyan-400 to-blue-500'      },
-    { name: 'Data Science',     icon: <FaChartBar />,     color: 'from-emerald-500 to-teal-500'   },
-    { name: 'Flask / Django',   icon: <FaFlask />,        color: 'from-gray-600 to-gray-800'      },
-    { name: 'Node.js',          icon: <FaNode />,         color: 'from-green-400 to-green-600'    },
-    { name: 'SQL / Database',   icon: <FaDatabase />,     color: 'from-orange-500 to-red-500'     },
-    { name: 'Git & GitHub',     icon: <FaGitAlt />,       color: 'from-red-600 to-orange-600'     },
-    { name: 'Java',             icon: <FaJava />,         color: 'from-red-500 to-amber-600'      },
-    { name: 'Pandas / NumPy',   icon: <FaTable />,        color: 'from-violet-500 to-purple-600'  },
-    { name: 'Scikit-learn',     icon: <FaCogs />,         color: 'from-yellow-400 to-orange-400'  },
-    { name: 'JavaScript',       icon: <FaJs />,           color: 'from-yellow-500 to-amber-500'   },
+    { name: 'Python',               icon: <FaPython />,     color: 'from-blue-500 to-cyan-500'       },
+    { name: 'Machine Learning',     icon: <FaBrain />,      color: 'from-purple-500 to-pink-500'     },
+    { name: 'Data Science',         icon: <FaChartBar />,   color: 'from-emerald-500 to-teal-500'    },
+    { name: 'Power BI / DAX',       icon: <FaChartPie />,   color: 'from-amber-500 to-yellow-500'    },
+    { name: 'Pandas / NumPy',       icon: <FaTable />,      color: 'from-violet-500 to-purple-600'   },
+    { name: 'Scikit-learn',         icon: <FaCogs />,       color: 'from-yellow-400 to-orange-400'   },
+    { name: 'XGBoost',              icon: <FaRocket />,     color: 'from-rose-500 to-red-600'        },
+    { name: 'Matplotlib / Seaborn', icon: <FaChartLine />,  color: 'from-sky-500 to-indigo-500'      },
+    { name: 'ETL & OLAP',           icon: <FaLayerGroup />, color: 'from-indigo-500 to-blue-600'     },
+    { name: 'SQL / Database',       icon: <FaDatabase />,   color: 'from-orange-500 to-red-500'      },
+    { name: 'MongoDB',              icon: <FaLeaf />,       color: 'from-emerald-600 to-green-600'   },
+    { name: 'Flask / Django',       icon: <FaFlask />,      color: 'from-gray-600 to-gray-800'       },
+    { name: 'FastAPI',              icon: <FaBolt />,       color: 'from-teal-500 to-emerald-600'    },
+    { name: 'React',                icon: <FaReact />,      color: 'from-cyan-400 to-blue-500'       },
+    { name: 'Node.js',              icon: <FaNode />,       color: 'from-green-400 to-green-600'     },
+    { name: 'JavaScript',           icon: <FaJs />,         color: 'from-yellow-500 to-amber-500'    },
+    { name: 'Java',                 icon: <FaJava />,       color: 'from-red-500 to-amber-600'       },
+    { name: 'Git & GitHub',         icon: <FaGitAlt />,     color: 'from-red-600 to-orange-600'      },
   ];
 
   const competencyGroups = [
     {
-      title: 'Data Science & ML',
+      title: 'Machine Learning & Data Science',
       color: 'text-red-500 dark:text-red-400',
-      items: 'EDA, Feature Engineering, Predictive Modeling, NLP, Statistical Analysis, Text Classification, Model Evaluation',
+      items: 'Data Analysis, Data Cleaning, Transformation & Preprocessing, Data Visualization, EDA, Feature Engineering, Model Evaluation, NLP, Predictive Analytics & Modeling, Statistical Analysis, Supervised Learning, Text Classification',
     },
     {
-      title: 'Web Development',
+      title: 'Data Processing, BI & Warehousing',
+      color: 'text-emerald-600 dark:text-emerald-400',
+      items: 'Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, Seaborn, Power BI, DAX, SQL Server, SQLite, SQL Queries, ETL Pipelines, Star Schema, OLAP',
+    },
+    {
+      title: 'Web & Mobile Development',
       color: 'text-blue-500 dark:text-blue-400',
-      items: 'React, Flask, Django, FastAPI, REST APIs, Full-Stack, Responsive Design, MongoDB',
+      items: 'Django, FastAPI, Flask, React, React Native, Expo, Node.js, Express.js, REST APIs, HTML5, CSS3, Bootstrap',
     },
     {
-      title: 'Tools & Platforms',
+      title: 'Tools, Platforms & Languages',
       color: 'text-purple-500 dark:text-purple-400',
-      items: 'GitHub, Jupyter Notebook, PyCharm, VS Code, Firebase, MongoDB Atlas',
+      items: 'GitHub, Jupyter Notebook, MongoDB, MySQL, PyCharm, VS Code — Languages: English (Professional), Tamil (Native), Sinhala (Basic)',
     },
   ];
 
@@ -111,9 +123,9 @@ export default function Skills() {
           </p>
         </motion.div>
 
-        {/* Skills Grid — 12 items: 4 cols on lg, 3 on sm, 2 on xs */}
+        {/* Skills Grid — 18 items: 6 cols on xl, 3 on sm/md/lg, 2 on xs */}
         <div
-          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 mb-14"
+          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 xl:grid-cols-6 gap-4 mb-14"
           role="list"
           aria-label="Technical skills"
         >

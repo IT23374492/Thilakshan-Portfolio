@@ -77,9 +77,9 @@ export default function Hero() {
             variants={fadeUp}
             className="text-5xl sm:text-6xl lg:text-7xl font-black leading-tight tracking-tight"
           >
-            <span className="text-gray-900 dark:text-white">Kanagarajah</span>{' '}
+            <span className="text-gray-900 dark:text-white">Thilakshan</span>{' '}
             <span className="bg-gradient-to-r from-red-500 to-orange-500 bg-clip-text text-transparent">
-              Thilakshan
+              Kanagarajah
             </span>
           </motion.h1>
 
@@ -181,7 +181,7 @@ export default function Hero() {
                 <div className="p-1 rounded-full bg-white dark:bg-gray-900">
                   <img
                     src={ProfileImg}
-                    alt="Kanagarajah Thilakshan – Data Science Undergraduate"
+                    alt="Thilakshan Kanagarajah – Data Science Undergraduate"
                     className="profile-float w-48 h-48 sm:w-60 sm:h-60 rounded-full object-cover"
                   />
                 </div>

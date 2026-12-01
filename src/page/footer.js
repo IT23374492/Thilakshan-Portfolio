@@ -98,7 +98,7 @@ export default function Foot() {
                            text-white font-bold rounded-xl py-4 px-10 text-lg
                            shadow-xl shadow-red-500/30 transition-all duration-200"
                 onClick={() => playSound(mail)}
-                aria-label="Send email to Kanagarajah Thilakshan"
+                aria-label="Send email to Thilakshan Kanagarajah"
               >
                 <MdOutlineEmail className="text-2xl" />
                 Contact Me
@@ -172,7 +172,7 @@ export default function Foot() {
             >
               <div className="h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
               <p className="mt-6 text-gray-500 text-sm">
-                © 2026 Kanagarajah Thilakshan. All rights reserved.
+                © 2026 Thilakshan Kanagarajah. All rights reserved.
               </p>
               <p className="mt-1 text-gray-600 text-xs">
                 Crafting intelligent solutions through data &amp; design.

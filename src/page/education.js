@@ -14,20 +14,20 @@ export default function Education() {
   const education = [
     {
       type: 'degree',
-      institution: 'Sri Lanka Institute of Information Technology (SLIIT)',
-      title: 'BSc (Hons) Information Technology – Data Science Specialization',
+      institution: 'Sri Lanka Institute of Information Technology (SLIIT), Northern Uni',
+      title: 'BSc (Hons) Information Technology (Specializing in Data Science)',
       period: 'Jul 2023 – Present',
       location: 'Jaffna',
-      description: 'Core focus: Data Science, Database Systems, Machine Learning, Natural Language Processing, Programming, Web Technologies.',
+      description: 'Core focus: Data Science, Machine Learning, Data Warehousing & BI, Statistical Modeling, Natural Language Processing, Database Systems, and Web Technologies.',
       icon: <FaGraduationCap />,
       accent: 'from-red-500 to-orange-400',
     },
     {
       type: 'certification',
       institution: 'ICBT Campus, Jaffna',
-      title: 'Diploma in IT & Languages (English & Sinhala)',
-      period: 'Oct 2023',
-      description: 'Comprehensive training in IT fundamentals and English / Sinhala language proficiency.',
+      title: 'Diploma in English and Information Technology',
+      period: '2023',
+      description: 'Comprehensive training in Information Technology fundamentals and English language proficiency.',
       icon: <FaCertificate />,
       accent: 'from-purple-500 to-indigo-500',
     },
@@ -43,6 +43,7 @@ export default function Education() {
 
   const courses = [
     'Machine Learning',
+    'Data Warehousing & Business Intelligence',
     'Data Mining',
     'Artificial Intelligence',
     'Data Structures & Algorithms',
@@ -52,8 +53,11 @@ export default function Education() {
   ];
 
   const certifications = [
+    'Open Science 101 – Certificate of Achievement | NASA, 2026 (Reproducible research, open data, open-source software & FAIR data principles)',
+    'AI Poster Participation – Think AI Expo | SLIIT Northern UNI, 2025 (Research poster on detecting deceptive online reviews using ML)',
+    'High Commendation Award | Jaffna Model United Nations (JMUN), 2023 (Leadership, diplomacy, negotiation & public speaking)',
     'Diploma in English and Information Technology – ICBT Campus, 2023',
-    'Gateway Foundation Program – John Keels, 2018',
+    'Gateway Foundation Program – John Keells, 2018',
   ];
 
   return (
@@ -180,7 +184,7 @@ export default function Education() {
             viewport={{ once: true }}
           >
             <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-4 text-left">
-              Certifications
+              Certifications &amp; Participation
             </h3>
             <ul className="space-y-3">
               {certifications.map((cert, idx) => (

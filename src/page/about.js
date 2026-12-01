@@ -69,7 +69,7 @@ export default function About() {
                                 transition-all duration-500">
                   <img
                     src={ProfileImg}
-                    alt="Kanagarajah Thilakshan – Data Science Undergraduate at SLIIT"
+                    alt="Thilakshan Kanagarajah – Data Science Undergraduate at SLIIT"
                     className="w-full max-w-xs sm:max-w-sm mx-auto rounded-xl object-cover h-80 sm:h-96"
                   />
                 </div>
@@ -88,7 +88,7 @@ export default function About() {
               >
                 Hi, I'm{' '}
                 <span className="bg-gradient-to-r from-red-500 to-orange-500 bg-clip-text text-transparent">
-                  Kanagarajah Thilakshan
+                  Thilakshan Kanagarajah
                 </span>
               </motion.h3>
 

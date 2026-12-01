@@ -6,10 +6,11 @@ import BankMarketingImg from "../img/bank-marketing.jpg";
 import AirlineAnalyticsImg from "../img/airline-analytics.jpg";
 import WorkBalanceImg from "../img/employee-work-balance.jpg";
 import Project1 from "../img/hall-booking-2.png";
-import Project2 from "../img/proj2.png";
 import Project3 from "../img/proj3.png";
-import Project4 from "../img/proj4.png";
-import Project7 from "../img/proj7.png";
+import BookStoreImg from "../img/book-store.jpg";
+import SmartGreenhouseImg from "../img/smart-greenhouse.jpg";
+import SmartTimetableImg from "../img/smart-timetable.jpg";
+import LankaVisitImg from "../img/lanka-visit.jpg";
 
 function use3DTilt() {
   const ref = useRef(null);
@@ -139,7 +140,7 @@ export default function Pro() {
       id: 5,
       title: 'Smart Timetable Management System',
       category: 'Machine Learning',
-      image: Project7,
+      image: SmartTimetableImg,
       tech: 'Python | Flask | Pandas | Machine Learning',
       description: 'Intelligent timetable generation using ML and EDA, with a web interface for timetable viewing and schedule optimization.',
       link: 'https://github.com/IT24101940/University_Timetable_System',
@@ -157,7 +158,7 @@ export default function Pro() {
       id: 7,
       title: 'Tourism Itinerary Management System',
       category: 'Web',
-      image: Project2,
+      image: LankaVisitImg,
       tech: 'Java | Servlets & JSP | MySQL | Bootstrap',
       description: 'Travel planning platform helping users select destinations and create structured itineraries with daily schedules.',
       link: 'https://github.com/IT24102261/LANKA-VISIT',
@@ -166,7 +167,7 @@ export default function Pro() {
       id: 8,
       title: 'Book Store Management System',
       category: 'Web',
-      image: Project4,
+      image: BookStoreImg,
       tech: 'Java | MySQL | CSS | HTML',
       description: 'Inventory management system for handling book inventory, customer details, and sales records with MySQL database integration.',
       link: 'https://github.com/KanagarajahThilakshan',
@@ -175,7 +176,7 @@ export default function Pro() {
       id: 9,
       title: 'Smart Greenhouse Monitoring',
       category: 'IoT',
-      image: Project7,
+      image: SmartGreenhouseImg,
       tech: 'Arduino | C/C++ | Sensors | IoT',
       description: 'Arduino-based greenhouse monitoring for temperature, humidity, and soil moisture with automated watering and ventilation controls.',
       link: 'https://github.com/KanagarajahThilakshan',

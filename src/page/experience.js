@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { motion } from 'framer-motion';
-import { FaBriefcase, FaCode, FaMapMarkerAlt, FaCalendarAlt } from 'react-icons/fa';
+import { FaBriefcase, FaMapMarkerAlt, FaCalendarAlt } from 'react-icons/fa';
 
 function use3DTilt() {
   const ref = useRef(null);
@@ -87,19 +87,7 @@ function ExperienceCard({ exp, idx }) {
 export default function Experience() {
   const experiences = [
     {
-      position: 'UI/UX Developer (Part-Time)',
-      company: 'Remote Project',
-      period: 'Nov 2024 – Jun 2025',
-      location: 'Remote',
-      description: [
-        'Tested user interfaces across desktops, tablets, and mobile devices, identifying layout issues and improving responsive user experience.',
-        'Resolved technical design challenges by applying modern UI/UX principles and collaborating with team members to improve interface usability.',
-        'Applied user-focused design principles and iterative testing to deliver polished, accessible, and performant interfaces.',
-      ],
-      icon: <FaCode />,
-    },
-    {
-      position: 'Assistant Pharmacist – Staff',
+      position: 'Assistant Pharmacist & Pharmacy Technician',
       company: 'Kurinchy',
       period: 'Nov 2021 – Present',
       location: 'Jaffna',
@@ -109,12 +97,12 @@ export default function Experience() {
         'Provided training support to team members on data-related software tools and analysis techniques used for operational tracking and decision support.',
       ],
       icon: <FaBriefcase />,
-    }
+    },
   ];
 
   const competencies = [
-    'Analytical Thinking', 'Problem-Solving', 'User-Focused Design',
-    'Collaborative Teamwork', 'Data Management', 'Technical Documentation', 'Team Training & Support',
+    'Analytical Thinking', 'Problem-Solving', 'Operational Compliance',
+    'Collaborative Teamwork', 'Data Management', 'Decision Support', 'Team Training & Support',
   ];
 
   return (
@@ -139,7 +127,7 @@ export default function Experience() {
           </h2>
           <div className="mt-3 mx-auto w-16 h-1 rounded-full bg-gradient-to-r from-red-500 to-orange-400" />
           <p className="mt-4 text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-base">
-            Combining analytical expertise with hands-on professional experience in pharmacy operations and UI/UX development.
+            Combining analytical expertise and data-driven operational tracking with hands-on experience in pharmacy operations.
           </p>
         </motion.div>
 
