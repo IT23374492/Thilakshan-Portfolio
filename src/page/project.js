@@ -2,6 +2,9 @@ import React, { useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaExternalLinkAlt } from 'react-icons/fa';
 
+import BankMarketingImg from "../img/bank-marketing.jpg";
+import AirlineAnalyticsImg from "../img/airline-analytics.jpg";
+import WorkBalanceImg from "../img/employee-work-balance.jpg";
 import Project1 from "../img/hall-booking-2.png";
 import Project2 from "../img/proj2.png";
 import Project3 from "../img/proj3.png";
@@ -98,6 +101,33 @@ export default function Pro() {
   const projects = [
     {
       id: 1,
+      title: 'Bank Marketing Campaign Response Prediction',
+      category: 'Machine Learning',
+      image: BankMarketingImg,
+      tech: 'Python | Scikit-learn | XGBoost | Pandas | NumPy',
+      description: 'Machine learning pipeline predicting term deposit subscriptions on the UCI Bank Marketing dataset with feature engineering, Gradient Boosting (0.8153 test ROC-AUC), and customer segmentation.',
+      link: 'https://github.com/IT23374492/Bank-Marketing-Campaign-Response-Prediction',
+    },
+    {
+      id: 2,
+      title: 'Global Airline Route & Revenue Analytics',
+      category: 'Data Science & BI',
+      image: AirlineAnalyticsImg,
+      tech: 'Python | SQL Server | Power BI | DAX | ETL | OLAP',
+      description: 'Aviation data warehouse integrating multi-year datasets (2010–2026) via Python ETL and star schemas, paired with interactive Power BI & DAX dashboards for route profitability and fleet efficiency.',
+      link: 'https://github.com/IT23374492/Globel-Aireline-Route-Revenue-Analytics',
+    },
+    {
+      id: 3,
+      title: 'Employee Work Balance Analysis',
+      category: 'Machine Learning',
+      image: WorkBalanceImg,
+      tech: 'Python | Scikit-learn | LASSO | Seaborn | Statistical Modelling',
+      description: 'Attrition analysis of 1,470 IBM HR records using hypothesis testing (t-test, ANOVA, Chi-square) and LASSO (88% accuracy, 0.813 AUC) with an Employee Wellbeing Early Warning Dashboard.',
+      link: 'https://github.com/IT23374492/Employee_Work_Balance_Analysis',
+    },
+    {
+      id: 4,
       title: 'Hall Booking Mobile Application',
       category: 'Mobile',
       image: Project1,
@@ -106,7 +136,7 @@ export default function Pro() {
       link: 'https://github.com/IT23374492/Hall-Booking-Frontend',
     },
     {
-      id: 2,
+      id: 5,
       title: 'Smart Timetable Management System',
       category: 'Machine Learning',
       image: Project7,
@@ -115,25 +145,25 @@ export default function Pro() {
       link: 'https://github.com/IT24101940/University_Timetable_System',
     },
     {
-      id: 3,
+      id: 6,
       title: 'Fake Review Detection System',
       category: 'Machine Learning',
       image: Project3,
       tech: 'Python | Flask | NLP | Scikit-learn',
       description: 'ML system detecting deceptive product reviews using NLP text classification, supervised learning, and model evaluation metrics.',
-      link: 'https://github.com/KanagarajahThilakshan',
+      link: 'https://github.com/IT23374492/Fake-Review-Detection-System',
     },
     {
-      id: 4,
-      title: 'Tourism Itinerary Management',
+      id: 7,
+      title: 'Tourism Itinerary Management System',
       category: 'Web',
       image: Project2,
-      tech: 'Web Development | HTML | CSS | JavaScript',
+      tech: 'Java | Servlets & JSP | MySQL | Bootstrap',
       description: 'Travel planning platform helping users select destinations and create structured itineraries with daily schedules.',
-      link: 'https://github.com/KanagarajahThilakshan',
+      link: 'https://github.com/IT24102261/LANKA-VISIT',
     },
     {
-      id: 5,
+      id: 8,
       title: 'Book Store Management System',
       category: 'Web',
       image: Project4,
@@ -142,7 +172,7 @@ export default function Pro() {
       link: 'https://github.com/KanagarajahThilakshan',
     },
     {
-      id: 6,
+      id: 9,
       title: 'Smart Greenhouse Monitoring',
       category: 'IoT',
       image: Project7,
@@ -152,7 +182,7 @@ export default function Pro() {
     },
   ];
 
-  const categories = ['All', 'Mobile', 'Machine Learning', 'Web', 'IoT'];
+  const categories = ['All', 'Machine Learning', 'Data Science & BI', 'Mobile', 'Web', 'IoT'];
   const filteredProjects = activeFilter === 'All'
     ? projects
     : projects.filter((p) => p.category === activeFilter);
